@@ -101,3 +101,7 @@ pip install rich
 python display_lfsr.py lfsr_output.hex
 ```
 Enjoy the rich aesthetic tables verifying your hardware's pseudo-randomness!
+
+A project by:
+[Vamshikrishna V Bidari](https://github.com/VamshikrishnaBidari)
+[Vikram Singh](https://github.com/Vikram131205)

@@ -122,13 +122,11 @@ module lfsr_tb;
 
         // Loop 255 times to capture 255 random numbers (a full 8-bit LFSR cycle)
         for (i = 0; i < 255; i = i + 1) begin
-            
+            // Wait for the next clock rising edge so the LFSR shifts to its next value
+            @(posedge aclk);
             // Format the current LFSR value (dut.lfsr_val) as a 2-digit Hexadecimal string ("%02X")
             // Write it to the file, followed by a new line (\n)
             $fwrite(fd, "%02X\n", dut.lfsr_val);
-            
-            // Wait for the next clock rising edge so the LFSR shifts to its next value
-            @(posedge aclk);
         end
 
         // Close the file so the operating system saves it properly
